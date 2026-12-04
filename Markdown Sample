@@ -1,0 +1,7 @@
+# Docs-as-Code Project One v1
+Edited by Jeremy Neece  
+4 December 2026  
+
+Docs-as-code has several advantages over traditional documentation written on word processors. The primary advantage is the portability of docs-as-code. Your documentation can be read by nearly all text formatting software and is easily moved from one application to another.  
+
+Secondly, docs-as-code documentation can be edited in a Git repository allowing multiple tram members to edit the documentation at the same time. This supports the continuous design / continuous integration development model. 
